@@ -1,6 +1,6 @@
 # hello-world
 
-A simple Pyton script that greets the world.
+A simple Python script that greets the world.
 
 ## Usage
 
@@ -8,7 +8,7 @@ A simple Pyton script that greets the world.
 python hello.py
 ```
 
-## Functons
+## Functions
 
 - `greet(name)` — returns a greeting message
-- `farewell(name)` — returns a farewell mesage
+- `farewell(name)` — returns a farewell message
